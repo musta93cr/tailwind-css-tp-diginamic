@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TP08 - Formulaire</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.3"></script>
+</head>
+
+<body>
+
+    <main class="">
+
+        <form>
+
+            <h1 class="font-bold text-center">Inscription à une formation</h1>
+
+            
+            <div class=" flex flex-col  gap-2 p-2 w-full max-w-sm">
+                <label class="font-bold" for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" class="mt-auto border rounded-md inline-block">
+            </div>
+
+            
+            <div class=" flex flex-col  gap-2 p-2 w-full max-w-sm">
+                <label class="font-bold" for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom" class="mt-auto border rounded-md inline-block ">
+            </div>
+
+            
+            <div class=" flex flex-col  gap-2 p-2 w-full max-w-sm">
+                <label for="email" class="font-bold">E-mail</label>
+                <input type="email" id="email" name="email" class="mt-auto border rounded-md inline-block ">
+            </div>
+
+            
+            <div class=" gap-2 p-2 w-full max-w-sm" >
+                <label for="formation" class="font-bold" >Formation</label>
+
+                <select id="formation" name="formation" class=" border rounded-md w-full max-w-xs sm:max-w-none ">
+                    <option value="">Choisissez une formation</option>
+                    <option value="dwwm">Développeur Web et Web Mobile</option>
+                    <option value="cda">Concepteur Développeur d'Applications</option>
+                    <option value="devops">DevOps</option>
+                </select>
+            </div>
+
+        
+            <fieldset class="border m-2">
+
+                <legend class="font-bold">Modalité</legend>
+
+                <div>
+                    <input type="radio" id="distance" name="modalite" value="distance" checked>
+                    <label for="distance">À distance</label>
+                </div>
+
+                <div>
+                    <input type="radio" id="presentiel" name="modalite" value="presentiel">
+                    <label for="presentiel">En présentiel</label>
+                </div>
+
+            </fieldset>
+            
+            <div class="flex justify-center">
+
+                
+                
+                <button type="submit" class="bg-indigo-600 text-center text-white mt-2 rounded-lg w-full ">S'inscrire</button>
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>
