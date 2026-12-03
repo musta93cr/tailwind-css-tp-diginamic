@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@theme{
+    --color-form-border:#3D6B35;
+    --radius-form:8px;
+    --color-form-button:#4F46E5;
+    --color-form-label:#1E2B33;
+}
+
+.label-form{
+    @apply font-bold text-form-label;
+}
+
+.input-label{
+    @apply mt-auto border-form-border border rounded-form inline-block ;
+
+}
+
+
+.btn-form{
+    @apply bg-form-button text-center text-white mt-2 rounded-lg w-full;
+}
