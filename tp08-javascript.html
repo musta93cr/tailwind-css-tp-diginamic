@@ -12,8 +12,18 @@
         function soumettre(){
             let button=document.querySelector('#button');
             button.classList.replace('bg-indigo-600', 'bg-red-900')
+            
+            message.classList.replace('hidden', 'block');
+            message.textContent="Le serveur est inaccessible,veuillez contacter l'administrateur";
+            setTimeout(masquerError,2000);}
+
+
+        ;
+
+        function masquerError(){
+            let message=document.querySelector('#error');
+            message.classList.add('hidden');
         }
-        
     </script>
 
 </head>
@@ -77,6 +87,8 @@
                 
                 
                 <button id="button" type="button" onclick="soumettre()" class="bg-indigo-600 text-center text-white mt-2 rounded-lg w-full oneclick">S'inscrire</button>
+            </div>
+            <div id="error" class="bg-red-900 text-white hidden mt-2" >
             </div>
 
         </form>
